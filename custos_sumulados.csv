@@ -1,0 +1,7 @@
+Data_Transacao,Fornecedor,ID_Custo_Dolar,Detalhe
+2023-11-20,DHL Express,3500.00,Frete de Emergencia
+2023-11-20,FedEx,1250.00,Taxa de Desembaraco
+2023-11-21,DHL Express,2100.00,Servico Padrao
+2023-11-22,Maersk,5800.00,Transporte Maritimo
+2023-11-23,DHL Express,150.00,Seguro de Carga
+2023-11-24,Maersk,4200.00,Frete de Urgencia
