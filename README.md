@@ -7,7 +7,7 @@ Este projeto demonstra um pipeline de Engenharia de Dados completo, focado na ot
 ### O Desafio de Negócios
 O custo final de importação/logística é volátil devido à falta de monitoramento diário da taxa de câmbio. O objetivo é transformar essa volatilidade em uma métrica monitorável.
 
-### A Solução
+### Solução
 O pipeline implementa um fluxo de trabalho em *batch* misto:
 1. **Ingestão Diária:** Coleta de cotações cambiais (API do Banco Central) para registrar a *snapshot* diária do risco.
 2. **Processamento Semanal:** Agregação dos dados da semana para calcular métricas de custo real (em Reais) por fornecedor, isolando o impacto da moeda.
