@@ -1,0 +1,7 @@
+# Arquivos de Sistema
+.vscode/
+__pycache__/
+
+# Arquivos sensíveis do ambiente Airflow/Docker
+.env
+logs/
